@@ -19,26 +19,27 @@ Ce que tu fais est entièrement dans le navigateur. Aucun logiciel à installer.
 
 ---
 
-## Étape 1 — Ajouter les fichiers Netlify à ton dépôt GitHub `go`
+## Étape 1 — Mettre tous les fichiers sur GitHub (une seule fois)
 
-1. Télécharge **`netlify-ajout.zip`** depuis l'espace de travail, dézippe-le
-   (clic droit → *Extraire tout*). Tu obtiens un dossier `netlify-ajout`
-   avec `netlify.toml` et un dossier `netlify`.
-2. Sur **github.com**, ouvre ton dépôt **`go`**.
-3. Bouton **Add file** (ou **+**) → **Upload files**.
-4. Glisse-dépose le contenu du dossier `netlify-ajout` :
-   le fichier `netlify.toml` **et** le dossier `netlify` entier.
-   - Si le glisser-dépose perd les dossiers : bouton **« choose your files »**,
-     sélectionne d'abord `netlify.toml`, valide, puis refais **Add file →
-     Upload files** pour les 3 fichiers du dossier `functions` en les
-     sélectionnant dans le dossier dézippé (ils doivent arriver dans
-     `netlify/functions/` — GitHub conserve le chemin quand on sélectionne
-     depuis l'explorateur un dossier entier).
-5. Bouton vert **Commit changes**.
-6. **Vérifie** la liste du dépôt : un fichier `netlify.toml` à la racine et
-   un dossier **`netlify`** contenant `functions`, avec à l'intérieur
-   `_go.mjs`, `api.mjs`, `v1.mjs`. Si des `.mjs` sont à la racine, dis-le-moi
-   avant de continuer (capture d'écran).
+1. Télécharge **`go-horizon-netlify.zip`** depuis l'espace de travail, puis
+   dézippe-le (clic droit → *Extraire tout*). Tu obtiens un dossier
+   `go-horizon` complet : les fichiers du site, `netlify.toml`, le dossier
+   `netlify/functions/` (3 fichiers `.mjs`) et le dossier `sons`.
+2. Sur **github.com**, ouvre ton dépôt **`go`** → bouton **Add file** →
+   **Upload files**.
+3. Ouvre le dossier dézippé `go-horizon` dans l'explorateur Windows,
+   sélectionne **tout** (`Ctrl+A`), puis **glisse-dépose** toute la
+   sélection dans la zone GitHub.
+   ⚠️ Le glisser-dépose est indispensable : il conserve les dossiers.
+   Le bouton « choose your files », lui, écrase les fichiers à la racine
+   et perd les dossiers `netlify/functions` et `sons`. Ne l'utilise pas.
+4. Bouton vert **Commit changes**.
+5. Vérifie la liste du dépôt : un dossier **`netlify`** contenant
+   `functions`, avec `_go.mjs`, `api.mjs`, `v1.mjs` ; le dossier `sons` ;
+   `netlify.toml` et `index.html` à la racine. Si le dossier `netlify`
+   n'apparaît pas, dis-le-moi avant de continuer (capture d'écran).
+
+---
 
 ## Étape 2 — Créer le site Netlify depuis GitHub
 
