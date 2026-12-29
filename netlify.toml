@@ -1,0 +1,10 @@
+# Netlify — Go Horizon
+# Le site statique est servi tel quel depuis la racine du dépôt.
+# Le mini-serveur (connexion Google, chat IA, recherche web) est dans
+# netlify/functions/ (_go.mjs partagé par api.mjs et v1.mjs).
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
