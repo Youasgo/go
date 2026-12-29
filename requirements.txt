@@ -1,0 +1,1 @@
+# Aucune dépendance : le serveur utilise uniquement la bibliothèque standard Python.

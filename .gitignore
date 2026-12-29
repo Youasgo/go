@@ -1,0 +1,14 @@
+# Secrets — jamais dans Git
+google_oauth.json
+litellm/.env
+.env
+
+# Environnements et caches
+.venv/
+__pycache__/
+.cache/
+*.pyc
+
+# Journaux locaux
+*.log
+out.log
